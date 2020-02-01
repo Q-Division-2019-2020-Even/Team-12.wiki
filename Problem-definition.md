@@ -28,10 +28,9 @@ _Step1_: Prepare the list of design objectives
 |-|-|
 |1.|Machine should be semi-automatic
 |2.|Machine should be portable
-|3.|Machine should be hygienic
-|4.|Machine should be user friendly
+|3.|Machine should be user friendly
 ### _problem definition version 1.1:_
-Design a semi  automatic winding machine ,which is able to accurate and hygienic winding process ,it should be portable and user friendly.
+Design a semi  automatic winding machine ,it should be portable and user friendly.
 ## 1.4 Identify the constraints
  _Step2_:Prepare a list of  design constraints
 
@@ -45,7 +44,7 @@ Design a semi  automatic winding machine ,which is able to accurate and hygienic
 |6.|	It should wind silk thread only
 |7.|	Machine should work for 2 hours continuously
 ### _Problem definition version 1.2:_
-Design a semi-automatic  winding machine ,which is able to do accurate and hygienic winding process ,it should be portable and user friendly. Machine must not exceed the volume of 15 cubic cm , should able to wind at least 5 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only.
+Design a semi-automatic  winding machine ,it should be portable and user friendly. Machine must not exceed the volume of 15 cubic cm , should able to wind at least 5 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only.
 ## 1.5 Establish function
 _step 3_:prepare a list of design funtions
 
@@ -59,7 +58,7 @@ _step 3_:prepare a list of design funtions
 |6.|Accept  the thread
 |7.|Display the message of working process
 ### _problem definition version 1.3:_
-Design a semi-automatic  winding machine ,which is able to do accurate and hygienic winding process ,it should be portable and user friendly. Machine must not exceed the volume of 5 cubic cm , should able to wind at least 10 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only. Machine  should indicate the user after winding process is completed and it should detect silk thread ,release thread and also accept thread.
+Design a semi-automatic  winding machine ,it should be portable and user friendly. Machine must not exceed the volume of 5 cubic cm , should able to wind at least 10 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only. Machine  should indicate the user after winding process is completed and it should detect silk thread ,release thread and also accept thread.
 
 
 
