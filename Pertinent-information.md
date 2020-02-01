@@ -37,7 +37,7 @@ An optical sensor is placed above or under the web to be controlled. Standard se
 
 Actuated knife cut-off
 It consists of a knife blade which is used to cut the web when the maximum roll diameter is reached. The knife blade is actuated either by means of pneumatic or electrical actuators.
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Winder_01_Pengo.jpg/220px-Winder_01_Pengo.jpg)
+
 references
 https://en.wikipedia.org/wiki/Winding_machine
 https://www.youtube.com/watch?v=05jpsSEF_Qs
