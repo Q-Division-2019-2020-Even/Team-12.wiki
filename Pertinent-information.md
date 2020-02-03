@@ -3,6 +3,7 @@ A winding machine or winder is a machine for wrapping string, twine, cord, threa
 In textiles
 Winders are used heavily in textile manufacturing, especially in preparation to weaving where the yarn is wound onto a bobbin and then used in a shuttle. Ball winders are another type of winder that wind the yarn up from skein form into balls. Ball winders are commonly used by knitters and occasionally spinners.
 
+
 ### Types of winding machine
 
 An engineer inspecting the winding machine.
@@ -252,3 +253,5 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 8)“Design of Machine Elements”, V. B. Bhandari; Tata McGraw-Hill; Edition II (2007);
 
 9)“Design Data Book”, PSG College of Technology; Kalaikathir Achchagam; Edition III (May 2013)
+
+10)https://www.tradekorea.com/product/detail/P664374/Automatic-Winding-Machine.html
