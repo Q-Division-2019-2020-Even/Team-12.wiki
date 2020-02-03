@@ -98,12 +98,11 @@ of the thread winder is displayed on the PC.
 Keywords: PIC Microcontroller, ZigBee, MP Lab, Proteus, DC Motor.
 
 Parts required
-1)PIC microcontroller 
-2)ZigBee
-3)MP lab
-4)Proteus
-5)DC Motor
-6)Design(frame)
+ 1)PIC microcontroller 
+ 2)MP lab
+ 3)Proteus
+ 4)DC Motor
+ 5)Design(frame)
 
 
 
@@ -144,6 +143,97 @@ Parts required
 
 
 
+
+
+
+
+components and sub-components needed for the project
+* Proximity sensor
+* buzzer
+* LCD screen 
+* PIC16F877A microcontroller
+* stepper motor
+* three phase geared induction motor
+* DC motor 
+* stepper motor
+*  platform design (frame)
+* spool
+* reel
+* silk thread
+* oled display 
+* IR sensor 
+* PIC microcontroller 
+* MP lab
+* Proteus
+* DC Motor
+* Design(frame)
+* stepper motors
+* ardiuno nano 3.0
+* Driver board
+* couple
+* linear bearing
+
+
+Proximity sensor
+![](https://cdn.sick.com/media/895/0/10/310/IM0045310.png)
+A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.
+
+A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. The object being sensed is often referred to as the proximity sensor's target. Different proximity sensor targets demand different sensors. For example, a capacitive proximity sensor or photoelectric sensor might be suitable for a plastic target; an inductive proximity sensor always requires a metal target.[citation needed]
+
+Proximity sensors can have a high reliability and long functional life because of the absence of mechanical parts and lack of physical contact between the sensor and the sensed object.
+
+Buzzer
+
+![](https://pngimage.net/wp-content/uploads/2018/05/buzzer-png-1.png)
+
+A buzzer or beeper is an audio signalling device,[1] which may be mechanical, electromechanical, or piezoelectric (piezo for short). Typical uses of buzzers and beepers include alarm devices, timers, and confirmation of user input such as a mouse click or keystroke.
+
+
+LCD screen
+
+![](https://sc02.alicdn.com/kf/HTB1T7nogNrI8KJjy0Fpq6z5hVXaj/wifi-small-lcd-screen.jpg)
+A liquid-crystal display (LCD) is a flat-panel display or other electronically modulated optical device that uses the light-modulating properties of liquid crystals combined with polarizers. Liquid crystals do not emit light directly, instead using a backlight or reflector to produce images in color or monochrome.[1] LCDs are available to display arbitrary images (as in a general-purpose computer display) or fixed images with low information content, which can be displayed or hidden, such as preset words, digits, and seven-segment displays, as in a digital clock. They use the same basic technology, except that arbitrary images are made from a matrix of small pixels, while other displays have larger elements. LCDs can either be normally on (positive) or off (negative), depending on the polarizer arrangement. For example, a character positive LCD with a backlight will have black lettering on a background that is the color of the backlight, and a character negative LCD will have a black background with the letters being of the same color as the backlight. Optical filters are added to white on blue LCDs to give them their characteristic appearance.
+
+
+
+PIC16F877A microcontroller
+![](https://5.imimg.com/data5/WA/FG/MY-7975257/pic16f877a-500x500.jpg)
+
+PIC (usually pronounced as "pick") is a family of microcontrollers made by Microchip Technology, derived from the PIC1650[1][2][3] originally developed by General Instrument's Microelectronics Division. The name PIC initially referred to Peripheral Interface Controller,[4] and is currently expanded as Programmable Intelligent Computer.[5] The first parts of the family were available in 1976; by 2013 the company had shipped more than twelve billion individual parts, used in a wide variety of embedded systems.
+
+Early models of PIC had read-only memory (ROM) or field-programmable EPROM for program storage, some with provision for erasing memory. All current models use flash memory for program storage, and newer models allow the PIC to reprogram itself. Program memory and data memory are separated. Data memory is 8-bit, 16-bit, and, in latest models, 32-bit wide. Program instructions vary in bit-count by family of PIC, and may be 12, 14, 16, or 24 bits long. The instruction set also varies by model, with more powerful chips adding instructions for digital signal processing functions.
+
+The hardware capabilities of PIC devices range from 6-pin SMD, 8-pin DIP chips up to 144-pin SMD chips, with discrete I/O pins, ADC and DAC modules, and communications ports such as UART, I2C, CAN, and even USB. Low-power and high-speed variations exist for many types.
+
+
+stepper motor
+![](https://robu.in/wp-content/uploads/2016/05/28BYJ-48-Stepper-Motor-and-ULN2003-Stepper-Motor-Driver-Good-Quality.jpg)
+
+A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+
+IR sensor
+![](https://5.imimg.com/data5/RD/OK/MY-40037788/sensors-switch-gears-500x500.jpg)
+A thermographic camera (also called an infrared camera or thermal imaging camera or thermal imager) is a device that creates an image using infrared radiation, similar to a common camera that forms an image using visible light. Instead of the 400–700 nanometre range of the visible light camera, infrared cameras are sensitive to wavelengths from about 1,000 nm (1 μm) to about 14,000 nm (14 μm). The art of capturing and analyzing the data they provide is called thermography.
+
+
+
+DC motor
+
+![](https://cdn.shopify.com/s/files/1/1007/2144/products/PH-Small-DC-Motor-6-volt_1024x1024.jpg?v=1491033563)
+
+
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current in part of the motor.
+
+
+|sl.no|components|mechanism|links
+|-|-|-|-|
+|1|DC motor|conversion of electrical energy to mechanical energy|https://en.wikipedia.org/wiki/DC_motor|
+|2|stepper motor|mechanical energy|https://en.wikipedia.org/wiki/Stepper_motor|
+|3|micro controller|programmable input/output peripherals|https://en.wikipedia.org/wiki/Microcontroller|
+|4|IR sensor|sense the radiation|https://en.wikipedia.org/wiki/Thermographic_camera|
+|5|LCD screen| display the progress|https://en.wikipedia.org/wiki/lcd_screen|
+|6|proximity sensor|sense the motion|https://en.wikipedia.org/wiki/proximity_sensor|
+
 # References 
 1)https://www.researchgate.net/publication/329738381_Automatic_Coil_Winding_Machine
 
@@ -162,8 +252,3 @@ Parts required
 8)“Design of Machine Elements”, V. B. Bhandari; Tata McGraw-Hill; Edition II (2007);
 
 9)“Design Data Book”, PSG College of Technology; Kalaikathir Achchagam; Edition III (May 2013)
-
-
-
-
-
