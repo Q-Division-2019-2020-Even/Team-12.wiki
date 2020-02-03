@@ -6,13 +6,14 @@ Wire winded coils are used in motors, solenoids, inductors and many other electr
 |-|-|-|-|
 |1.|Should the machine be automatic or manual?|The machine should be semi-automatic|Objective
 |2.|Machine should be fixed or portable?|The machine should be portable|Objective
-|3.|What should be size of Machine?|Less then 2 kgs|Constraint
+|3.|What should be weight of Machine?|Less then 2 kgs|Constraint
 |4.|What should be the size of machine?|Dimensions:15 cm15* cm15*cm|Constraint
 |5.|How much thread should be fixed per minute?|At least 5 meter|Constraint
 |6.|Should the machine be user friendly?|yes|Objective
 |7.|What other features are expected?|It should have indicator to signal process completion|Functions
 |8.|How much machine can cost?|Try to make it within Rs.2000|Constraint
 |9.|What other features are expected?|Should sense thread|Function
+
 ## 1.2 Basic Survey and requirement
 |SI.NO|Observation from surveys|Requirements
 |-|-|-|
@@ -52,7 +53,7 @@ _step 3_:prepare a list of design funtions
 |-|-|
 |1.|Wind the thread
 |2.|Winding thread tightly
-|3.|Indicate that process has been completed to the user
+|3.|Indicate completion of process
 |4.|Detect silk thread
 |5.|Release thread 
 |6.|Accept  the thread
