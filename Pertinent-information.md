@@ -54,13 +54,14 @@ It consists of a knife blade which is used to cut the web when the maximum roll 
  Deals with the design of a fully automated coil winding machine for stator winding of a motor used in submersible pumps. The conventional coil winding machine winds copper wire onto a former (winding fixture). The former i# s attached to the sliding arm which is actuated manually. The machine winds the coil within the slots of the former. The length of the former is 9.2 cm. The number of slots and windings per slot are customized.  The three phase geared induction motor actuates the rotation of sliding arm with suitable belt and pulley arrangement. Proximity sensor is used to count the number of turns of the sliding arm. The machine winds the coil of 110 turns per minute at 120 rpm. Shifter assembly consists of series of nylon pulleys to maintain tension and linear alignment. The ball screw mechanism is used for precise slot shifting, and it is driven by stepper motor. The machine is controlled by the PIC16F877A microcontroller. The required number of turns and slots is given as input through a keypad which is displayed in a LCD. After the process is over, it is notified through a buzzer. The approximate cost of the developed machine is reduced very much.
 
 ###  Parts required as per the first project
-1)Proximity sensor
-2)buzzer
-3)LCD screen 
-4)PIC16F877A microcontroller
-5)stepper motor
-6)three phase geared induction motor
-7)Design(frame)
+* Proximity sensor 
+* buzzer
+* LCD screen
+* PIC16F877A microcontroller 
+* stepper motor
+* three phase geared induction motor 
+
+
 
 
 ### PROJECT 2
@@ -76,12 +77,12 @@ The following project deals with the winding of a wire.
    
   A coil winding machine is a machine for winding coil onto a spool, bobbin and many more. This coil winding machine is one of types of winding machine that available in industries today. From multi speeded machines to medium, large and extra-large machines To complete a coil using manual coil winding machine will be inconvenience and waste of time. Therefore, fabrication of coil winding machine will be done in this project which is controlled by two stepper motor using Ardiuno program. This machine is inexpensive, easy to operate and build in a small-scale size. This project also can be used for training students in winding of small transformers & relay coils.
 Parts required 
-1)stepper motors                                         
-2)ardiuno nano 3.0
-3)Driver board
-5)linear bearing
+* stepper motors                                         
+* ardiuno nano 3.0
+* Driver board
+* linear bearing
 
- 
+
 ### PROJECT 3
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/download.jfif)    
@@ -95,11 +96,11 @@ ZigBee is used to communicate between user and the processor. The current status
 of the thread winder is displayed on the PC.
 Keywords: PIC Microcontroller, ZigBee, MP Lab, Proteus, DC Motor.
 Parts required
- 1)PIC microcontroller 
- 2)MP lab
- 3)Proteus
- 4)DC Motor
- 5)Design(frame)
+*  PIC microcontroller 
+*  MP lab
+*  Proteus
+*  DC Motor
+ 
 
 
 ### PROJECT 4
@@ -110,14 +111,13 @@ Parts required
 
  The aim to design the silk winding machine is that to reduce the time for the winding of silk. The novelty of this machine is lies between, it makes use of a belt and pulley to guide the silk wound over the drum and cone. Groove drum having the groove in the different angle which will help to wound with ease and quick. The grooves are in standard size of 10”, 20”,and 30”and up to 70”. The start angle of winding is effective on tightening of silk curvature and the wider start angle cause tighter curvature and more length of silk. 
 Parts required 
-1)DC motor 
-2)stepper motor
-3) platform design (frame)
-4)spool
-5)reel
-6)silk thread
-7)oled display 
-8)optic sensor
+* DC motor 
+* stepper motor
+* spool
+* reel
+* silk thread
+* oled display 
+* optic sensor
 
 
 ## components and sub-components needed for the project
