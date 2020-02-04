@@ -7,6 +7,7 @@
 ## DESIGN 3
 ![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/New%20Doc%202020-02-03%2018.15.07_2.jpg)
 
+![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/pugh%201.png?raw=true)
 
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/pugh%202.png?raw=true)
