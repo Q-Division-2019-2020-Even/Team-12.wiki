@@ -1,4 +1,5 @@
 ## DESIGN 1
+![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/first%20pic.png?raw=true)
 
 
 ## DESIGN 2
