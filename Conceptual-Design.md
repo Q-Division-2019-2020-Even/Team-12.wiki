@@ -10,6 +10,7 @@
 ![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/third%20pic.png?raw=true)
 
 ## DESIGN 4
+![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/fourth%20pic.png?raw=true)
 
 
 
