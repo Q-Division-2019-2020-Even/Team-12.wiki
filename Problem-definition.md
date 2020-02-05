@@ -6,7 +6,7 @@ Wire winded coils are used in motors, solenoids, inductors and many other electr
 |-|-|-|-|
 |1.|Should the machine be automatic or manual?|Semi-Automatic|Objective
 |2.|Machine should be fixed or portable?|Portable|Objective
-|3.|What should be weight of Machine?|Less than 1.5 kgs|Constraint
+|3.|What should be weight of Machine?|Less than 1.5 kgs|objective
 |4.|What should be the size of machine?|Dimensions:15cm*15cm*15cm|Constraint
 |5.|How much thread should be fixed per minute?|At least 5 meter|Constraint
 |6.|Should the machine be user friendly?|Yes|Objective
