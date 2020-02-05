@@ -42,7 +42,7 @@ Design a semi  automatic winding machine ,it should be portable and user friendl
 |SI.NO|	Constraints
 |-|-|
 |1.|    Machine should be less weighted
-|2.|	Dimensions 15 cubic cm
+|2.|	Dimensions 4*5 feet
 |3.|	Machine should wind at least 5 meter thread per minute
 |4.|	The machine should cut at any particular length
 |5.|	Budget of the Machine  should be less than 2000
@@ -50,7 +50,7 @@ Design a semi  automatic winding machine ,it should be portable and user friendl
 |7.|	Machine should work for 2 hours continuously
 
 ### _Problem definition version 1.2:_
-Design a semi-automatic  winding machine ,it should be portable and user friendly. Machine must not exceed the volume of 15 cubic cm , should able to wind at least 5 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only.
+Design a semi-automatic  winding machine ,it should be portable and user friendly. Machine must not exceed than mentioned dimensions. should able to wind at least 5 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only.
 ## 1.5 Establish function
 _step 3_:prepare a list of design funtions
 
