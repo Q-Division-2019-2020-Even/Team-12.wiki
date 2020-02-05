@@ -42,7 +42,7 @@ Design a semi  automatic winding machine ,it should be portable and user friendl
 |SI.NO|	Constraints
 |-|-|
 |1.|    Machine should be less weighted
-|2.|	Dimensions 4*5 feet
+|2.|	Dimensions 2*2 feet
 |3.|	Machine should wind at least 5 meter thread per minute
 |4.|	The machine should cut at any particular length
 |5.|	Budget of the Machine  should be less than 2000
@@ -61,7 +61,7 @@ _step 3_:prepare a list of design funtions
 |3.|Wind the thread
 |4.|Winding thread tightly
 |5.|Indicate completion of process
-|6.|Detect silk thread
+|6.|Detect thread
 |7.|Release thread 
 |8.|Accept  the thread
 |9.|Display the message of working process
