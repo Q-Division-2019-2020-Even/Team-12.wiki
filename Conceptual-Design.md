@@ -26,7 +26,7 @@ Justification:
 Justification:
 ![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/idea3.png?raw=true)
 Justification:
-![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/idea4.png?raw=true)
+![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/Screenshot%20(16).png?raw=true)
 
 
 
