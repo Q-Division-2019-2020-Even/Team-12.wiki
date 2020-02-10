@@ -4,6 +4,7 @@
 
 
 ## DESIGN 2
+![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/final%201_3.jpg?raw=true)
 
 
 
