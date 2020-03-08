@@ -1,10 +1,10 @@
 ## Battery size
-* Mass=90 × 10^-3 kg
-* Coefficient of friction =0.1
-* a=9.8×100cm/sec^2
-* radius=0.8cm\
+Mass=90 × 10^-3 kg\
+Coefficient of friction =0.1\
+a=9.8×100cm/sec^2\
+radius=0.8cm\
 Therefore,Torque=0.1×90×10^-3×9.8×100×0.8\
-Torque =7.086\
+Torque =7.086 Nm\
 According to the table the rpm of motor is 15rpm.
 
 ## Voltage of Battery
