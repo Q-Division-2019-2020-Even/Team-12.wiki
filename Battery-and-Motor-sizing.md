@@ -14,7 +14,7 @@ radius of the shaft(r)=0.8cm\
 Factor of safety(f)=1.5\
 Force(F)=m*g*coefficient of friction\
 Therefore,Torque=0.1(90×10^-3)(9.8×100)(0.8)\
-Torque =7.086 Nm\
+Torque =7.086 Nm
 ### According to the table the rpm of motor is 15rpm.
 ## 2.servo motor-1
 mass(m)=20g=0.02kg\
@@ -22,7 +22,7 @@ Perpendicular distance (r)=15cm\
 Acceleration =980 cm/sec^2=9.8 m/s^2\
 Factor of safety =1.5\
 Force (F)=m*g=0.02*980=19.6\
-Torque=F*r*f=19.6*15*1.5=441 kg-cm\
+Torque=F*r*f=19.6*15*1.5=441 kg-cm
 ## 3.Servo Motor-2
 Mass(m)=90 gm\
 perpendicular distance(r)=15 cm\
