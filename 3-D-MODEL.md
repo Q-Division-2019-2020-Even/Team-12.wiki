@@ -1,0 +1,8 @@
+# SUB-COMPONENT-1
+THREAD-GUIDING
+
+# SUB-COMPONENT-2
+CUTTING MECHANISM
+#**FINAL 3D-MODEL** 
+![](finalmodel.png)
+![](final1.png)
