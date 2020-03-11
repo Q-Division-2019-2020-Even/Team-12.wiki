@@ -38,7 +38,7 @@ SI.No|selected motor type|torque (in kg)|RPM|Current consumption|voltage require
 |-|-|-|-|-|-|
 1.|DC Motor|7.08|15|300 mA|12v
 2.|servo Motor-1|441|-|170 mA|5v
-3.|servo motor-2||-|120 mA|10-12v
+3.|servo motor-2|199.125|-|120 mA|10-12v
  
 
 
