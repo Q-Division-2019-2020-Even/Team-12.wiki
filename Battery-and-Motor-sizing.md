@@ -2,9 +2,9 @@
 Number of motor using 3
 |SI No|Kind of motor needed|Position of Motor
 |-|-|-|
-1.|DC Motor |output bobbin
+1.|DC Motor |output reel
 2.|servo Motor|cutting unit
-3.|servo Motor|Linear motion
+3.|servo Motor|uniform motion
 ## 1.DC Motor
 
 Mass of shaft(m)=90 × 10^-3 kg\
