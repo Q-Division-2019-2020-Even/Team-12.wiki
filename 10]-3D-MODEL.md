@@ -6,7 +6,7 @@
 
 # SUB-COMPONENT-2
 **CUTTING MECHANISM**
-![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/Screenshot%20(42).png)
+![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/Screenshot%20(42).png)![](https://github.com/Q-Division-2019-2020-Even/Team-12/blob/master/cut.jpg)
 ***
 # SUB-COMPONENT-3
 SPOOLING\
