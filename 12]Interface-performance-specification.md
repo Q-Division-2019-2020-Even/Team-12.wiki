@@ -1,4 +1,4 @@
-# interface performance specification
+# Interface performance specification
 ### sub system identified:
 * Linear motion unit
 * Spool handling unit
