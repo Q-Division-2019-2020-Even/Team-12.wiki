@@ -1,0 +1,11 @@
+# Function specification
+
+|Function|Specification |
+|-|-|
+|Hold the spool|Should be parallel to the base|
+|Indicate the start of the process|The LED blinks for a second|
+|Drag the silk thread|The DC motor placed at the output should drag the wool smoothly with the help of pulleys|
+|Winding around the output spool|It should take place with linear motion|
+|Linear motion|The article used for linear motion should be perpendicular to the base|
+Indicate the end of the process|The LED blinks for a second after winding is completed|
+|Cutting of the silk thread||
