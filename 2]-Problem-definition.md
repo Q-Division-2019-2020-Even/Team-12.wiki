@@ -12,9 +12,8 @@ Wire winded coils are used in motors, solenoids, inductors and many other electr
 |6.|Should the machine be user friendly?|Yes|Objective
 |7.|What other features are expected?|Indicate process completion|Function
 |8.|How much machine can cost?|Approx Rs.2000|Constraint
-|9.|Should the machine sense the thread|Yes|Function
-|10.|Should the machine detect the spool?|Yes|Function
-|11.|Should the machine have automatic cut operation after reaching the limit?|Yes|Function
+|9.|Should the machine detect the spool?|Yes|Function
+|10.|Should the machine have automatic cut operation after reaching the limit?|Yes|Function
 
 ## 1.2 Basic Survey and requirement
 |SI.NO|Observation from surveys|Requirements
