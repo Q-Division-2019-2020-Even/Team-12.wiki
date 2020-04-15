@@ -61,13 +61,12 @@ _step 3_:prepare a list of design funtions
 |3.|Wind the thread
 |4.|Winding thread tightly
 |5.|Indicate completion of process
-|6.|Detect thread
-|7.|Release thread 
-|8.|Accept  the thread
-|9.|Display the message of working process
+|6.|Release thread 
+|7.|Accept  the thread
+|8.|Display the message of working process
 
 ### _Problem Definition version 1.3:_
-Design a semi-automatic  winding machine ,it should be portable and user friendly. Machine must not exceed the mentioned dimensions, should able to wind at least 10 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only. Machine  should indicate the user after winding process is completed and it should detect thread ,release thread and also accept thread.
+Design a semi-automatic  winding machine ,it should be portable and user friendly. Machine must not exceed the mentioned dimensions, should able to wind at least 10 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only. Machine  should indicate the user after winding process is completed and release thread and also accept thread.
 
 
 
