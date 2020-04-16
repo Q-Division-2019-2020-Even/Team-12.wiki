@@ -8,4 +8,4 @@
 |Winding around the output spool|It should take place with linear motion|
 |Linear motion|The article used for linear motion should be perpendicular to the base|
 Indicate the end of the process|The LED blinks for a second after winding is completed|
-|Cutting of the silk thread||
+|Cutting of the silk thread|blade should move in To and fro motion that we can easily cut the thread|
