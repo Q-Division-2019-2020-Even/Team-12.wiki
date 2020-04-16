@@ -12,8 +12,7 @@ Wire winded coils are used in motors, solenoids, inductors and many other electr
 |6.|Should the machine be user friendly?|Yes|Objective
 |7.|What other features are expected?|Indicate process completion|Function
 |8.|How much machine can cost?|Approx Rs.2000|Constraint
-|9.|Should the machine detect the spool?|Yes|Function
-|10.|Should the machine have automatic cut operation after reaching the limit?|Yes|Function
+|9.|Should the machine have automatic cut operation after reaching the limit?|Yes|Function
 
 ## 1.2 Basic Survey and requirement
 |SI.NO|Observation from surveys|Requirements
@@ -62,7 +61,7 @@ _step 3_:prepare a list of design funtions
 |5.|Indicate completion of process
 |6.|Release thread 
 |7.|Accept  the thread
-|8.|Display the message of working process
+|8.|Indication of end end process with blinking of light
 
 ### _Problem Definition version 1.3:_
 Design a semi-automatic  winding machine ,it should be portable and user friendly. Machine must not exceed the mentioned dimensions, should able to wind at least 10 m per minute ,budget to build should not exceed Rs.2000 and it should work for at least 2 hour continuously, it should cut  at any particular length and it should wind silk thread only. Machine  should indicate the user after winding process is completed and release thread and also accept thread.
