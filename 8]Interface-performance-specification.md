@@ -26,19 +26,20 @@ Spatial interaction |yes|---|
 |-|-|-|
 Material interaction |material silk thread and its thickness 0.5mm |---|
 Data interaction|---|---|
-Spatial interaction |degree of freedom 0 spool is fixed part|---|
+Spatial interaction |degree of freedom 2 i.e one for fro motion and another for winding|---|
 
 Spool handling unit|uniform guiding  unit|cutting unit|
 |-|-|-|
-Material interaction |material silk thread and its thickness 0.5mm  ||
+Material interaction |material silk thread and its thickness 0.5mm  |material silk thread and its thickness 0.5mm |
 Data interaction|---|---|
-Spatial interaction |yes|yes|
+Spatial interaction |degrees of freedom 0 i.e spool part is fixed |degrees of freedom 0 i.e spool part is fixed |
 
 cutting unit|Spool handling unit|Linear motion unit|
 |-|-|-|
-Material interaction | yes|---|
+Material interaction |material silk thread and its thickness 0.5mm   |---|
 Data interaction|---|---|
-Spatial interaction |yes|---|
+Spatial interaction |degrees of freedom 2 i.e one for winding and another is To and fro motion|---|
+
 
 ***
 
